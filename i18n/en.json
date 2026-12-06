@@ -97,6 +97,22 @@
     "subtext": "We have received your property details. We will contact you within 48 hours with a direct, no-obligation offer.",
     "backHome": "Back to home"
   },
+  "feedback": {
+    "notFound": {
+      "title": "Page not found",
+      "description": "The page you are looking for does not exist or has moved.",
+      "home": "Back to home"
+    },
+    "error": {
+      "title": "Something went wrong",
+      "description": "Please try again. If the problem continues, return to the homepage.",
+      "retry": "Try again",
+      "home": "Back to home"
+    },
+    "loading": {
+      "label": "Loading page"
+    }
+  },
   "footer": {
     "logoAlt": "Huurbaken",
     "tagline": "Direct acquisitions of rented homes and residential buildings across the Netherlands.",

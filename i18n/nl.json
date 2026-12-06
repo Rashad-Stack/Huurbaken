@@ -97,6 +97,22 @@
     "subtext": "Wij hebben uw pandgegevens ontvangen. Binnen 48 uur nemen wij contact met u op met een vrijblijvend direct bod.",
     "backHome": "Terug naar home"
   },
+  "feedback": {
+    "notFound": {
+      "title": "Pagina niet gevonden",
+      "description": "De pagina die u zoekt bestaat niet of is verplaatst.",
+      "home": "Terug naar home"
+    },
+    "error": {
+      "title": "Er is iets misgegaan",
+      "description": "Probeer het opnieuw. Blijft dit probleem bestaan, ga dan terug naar de homepage.",
+      "retry": "Opnieuw proberen",
+      "home": "Terug naar home"
+    },
+    "loading": {
+      "label": "Pagina wordt geladen"
+    }
+  },
   "footer": {
     "logoAlt": "Huurbaken",
     "tagline": "Directe aankoop van verhuurde woningen en woongebouwen in heel Nederland.",
