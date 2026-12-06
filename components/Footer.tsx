@@ -11,10 +11,10 @@ export function Footer() {
   const t = useTranslations('footer')
 
   return (
-    <footer className="bg-[#1B2F4E] text-white py-8">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+    <footer className="border-t border-[#C4C6CF] bg-white py-8">
+      <div className="max-w-7xl mx-auto px-4 md:px-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
         <div className="flex flex-col gap-2">
-          <Link href={`/${locale}`} className="mb-4">
+          <Link href={`/${locale}`}>
             <Image
               src="/logo.svg"
               alt={t('logoAlt')}
@@ -23,11 +23,11 @@ export function Footer() {
               height={53}
             />
           </Link>
-          <p className="font-medium text-sm text-[#B8960C] max-w-md">
+          <p className="text-sm text-[#43474E] max-w-md">
             {t('tagline')}
           </p>
         </div>
-        <p className="text-sm text-white/70">
+        <p className="text-sm text-[#43474E]">
           &copy; {new Date().getFullYear()} Huurbaken B.V. {t('rights')}
         </p>
       </div>
