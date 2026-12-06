@@ -25,30 +25,39 @@ export function HowItWorks() {
   ]
 
   return (
-    <section id="how-it-works" className="py-16 md:py-20 bg-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col gap-10">
-        <div className="max-w-2xl flex flex-col gap-2">
-          <h2 className="font-bold text-3xl sm:text-4xl text-[#1A1A1A] text-balance">
+    <section id="how-it-works" className="bg-white py-12 md:py-20">
+      <div className="mx-auto flex max-w-7xl flex-col gap-8 px-4 md:px-8">
+        <div className="flex max-w-2xl flex-col gap-2">
+          <h2 className="text-balance text-[28px] font-bold leading-[34px] text-[#1A1C1E] md:text-[36px] md:leading-[44px]">
             {t('title')}
           </h2>
-          <p className="text-base text-[#6B7280] text-pretty">
+          <p className="text-pretty text-base leading-6 text-[#43474E]">
             {t('subtitle')}
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+        <div className="grid grid-cols-1 items-stretch gap-6 md:grid-cols-3">
           {steps.map((step, index) => (
-            <Card key={index} className="h-full flex flex-col gap-4 p-6 rounded-lg border border-[#E5E7EB] bg-white">
+            <Card
+              key={step.number}
+              className="flex h-full flex-col gap-4 rounded-xl border border-[#C4C6CF] bg-white p-6 shadow-none"
+            >
               <div className="flex items-center gap-4">
-                <span className="w-10 h-10 rounded-full bg-[#1B2F4E] text-white font-medium text-lg tabular-nums flex items-center justify-center shrink-0">
+                <span
+                  className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-base font-semibold leading-6 tabular-nums ${
+                    index === 2
+                      ? 'bg-[#C9A84C] text-[#1A1C1E]'
+                      : 'bg-[#1E3A5F] text-white'
+                  }`}
+                >
                   {step.number}
                 </span>
-                <span className="h-px flex-1 bg-[#E5E7EB]" />
+                <span className="h-px flex-1 bg-[#C4C6CF]" />
               </div>
-              <h3 className="font-semibold text-lg text-[#1A1A1A]">
+              <h3 className="text-xl font-semibold leading-7 text-[#1A1C1E]">
                 {step.title}
               </h3>
-              <p className="text-base text-[#6B7280]">
+              <p className="text-base leading-6 text-[#43474E]">
                 {step.desc}
               </p>
             </Card>
