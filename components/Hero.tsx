@@ -53,7 +53,7 @@ export function Hero() {
         <div className="lg:col-span-6">
           <div className="relative aspect-[4/3] rounded-lg overflow-hidden border border-[#E5E7EB] shadow-sm bg-[#F8F8F8]">
             <Image
-              src="/hero-property.jpg"
+              src="/vlad-hilitanu-oKc7vCb4SS4-unsplash.jpg"
               alt={t('imageAlt')}
               fill
               className="object-cover"

@@ -201,7 +201,7 @@ export function LeadForm() {
                         >
                           <SelectValue placeholder={t('selectPropertyType')} />
                         </SelectTrigger>
-                        <SelectContent>
+                        <SelectContent className="border-[#C4C6CF] bg-white text-[#1A1C1E]">
                           <SelectItem value="APARTMENT" className="text-base">{t('propertyTypes.APARTMENT')}</SelectItem>
                           <SelectItem value="HOUSE" className="text-base">{t('propertyTypes.HOUSE')}</SelectItem>
                           <SelectItem value="BUILDING" className="text-base">{t('propertyTypes.BUILDING')}</SelectItem>
