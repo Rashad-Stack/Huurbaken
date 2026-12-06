@@ -1,0 +1,80 @@
+{
+  "nav": {
+    "howItWorks": "How it works",
+    "contact": "Contact",
+    "getOffer": "Get free offer"
+  },
+  "hero": {
+    "badge": "Fast & Certain",
+    "headline": "Sell your rented property directly with certainty",
+    "subheadline": "Huurbaken buys rented homes and buildings directly from owners across the Netherlands. No agent, no open houses, no hassle.",
+    "cta": "Get free offer",
+    "secondaryCta": "How it works"
+  },
+  "trust": {
+    "title": "Why Dutch property owners choose Huurbaken",
+    "fast": {
+      "title": "Response within 48 hours",
+      "desc": "We will contact you within 48 hours after your request."
+    },
+    "noAgent": {
+      "title": "No agent needed",
+      "desc": "No agent fees, no open houses, no hassle."
+    },
+    "guaranteed": {
+      "title": "Guaranteed offer",
+      "desc": "You always receive a fair and transparent offer from us."
+    },
+    "tenants": {
+      "title": "Tenants can stay",
+      "desc": "We buy rented properties — your tenants do not have to leave."
+    }
+  },
+  "howItWorks": {
+    "title": "How it works",
+    "subtitle": "In three simple steps you sell your property to Huurbaken.",
+    "step1": {
+      "title": "Share your property details",
+      "desc": "Fill in the form with your contact details and property information."
+    },
+    "step2": {
+      "title": "Receive an offer in 48 hours",
+      "desc": "We review your request and contact you with a fair offer."
+    },
+    "step3": {
+      "title": "Direct transfer of the money",
+      "desc": "After agreement we handle everything. You receive the money directly."
+    }
+  },
+  "form": {
+    "title": "Request your free property offer",
+    "subtitle": "Tell us about your property. We will contact you within 48 hours.",
+    "firstName": "First name",
+    "lastName": "Last name",
+    "email": "Email address",
+    "phone": "Phone number",
+    "propertyAddress": "Property address",
+    "propertyType": "Property type",
+    "propertyTypes": {
+      "APARTMENT": "Apartment",
+      "HOUSE": "House",
+      "BUILDING": "Building",
+      "COMMERCIAL": "Commercial property",
+      "OTHER": "Other"
+    },
+    "message": "Additional information (optional)",
+    "messagePlaceholder": "Tell us more about your property, tenants, or other relevant details.",
+    "submit": "Send request",
+    "submitting": "Sending...",
+    "error": "Something went wrong. Please try again."
+  },
+  "thankYou": {
+    "headline": "Thank you for your request",
+    "subtext": "We will contact you within 48 hours about your property.",
+    "backHome": "Back to home"
+  },
+  "footer": {
+    "tagline": "Huurbaken buys rented homes and buildings directly from owners.",
+    "rights": "All rights reserved."
+  }
+}

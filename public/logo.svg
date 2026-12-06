@@ -1,0 +1,8 @@
+<svg width="200" height="50" viewBox="0 0 200 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- House icon -->
+  <path d="M10 35 L10 20 L20 10 L30 20 L30 35 L10 35 Z" fill="#1B2F4E"/>
+  <path d="M14 25 L14 32 L26 32 L26 25 L14 25 Z" fill="#B8960C"/>
+  <path d="M18 25 L18 32 L22 32 L22 25 L18 25 Z" fill="#1B2F4E"/>
+  <!-- Wordmark -->
+  <text x="40" y="32" font-family="Inter, sans-serif" font-weight="700" font-size="24" fill="#1B2F4E">Huurbaken</text>
+</svg>
