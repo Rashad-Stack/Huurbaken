@@ -2,53 +2,60 @@
   "nav": {
     "howItWorks": "How it works",
     "contact": "Contact",
-    "getOffer": "Get free offer"
+    "getOffer": "Get free offer",
+    "logoAlt": "Huurbaken",
+    "primaryNavigation": "Primary navigation",
+    "languageSelector": "Language selector",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
   },
   "hero": {
-    "badge": "Fast & Certain",
+    "badge": "Direct Dutch Property Acquisitions",
     "headline": "Sell your rented property directly with certainty",
-    "subheadline": "Huurbaken buys rented homes and buildings directly from owners across the Netherlands. No agent, no open houses, no hassle.",
+    "subheadline": "Huurbaken buys rented homes and residential buildings directly from landlords across the Netherlands. Receive a binding offer within 48 hours—no agent fees, and your tenants stay undisturbed.",
     "cta": "Get free offer",
-    "secondaryCta": "How it works"
+    "secondaryCta": "How it works",
+    "imageAlt": "Modern Dutch residential brick apartment building in the Netherlands"
   },
   "trust": {
     "title": "Why Dutch property owners choose Huurbaken",
+    "subtitle": "A straightforward, institutional acquisition process built around speed, discretion, and tenant continuity.",
     "fast": {
-      "title": "Response within 48 hours",
-      "desc": "We will contact you within 48 hours after your request."
+      "title": "48hr response",
+      "desc": "Receive a concrete valuation and written acquisition proposal within two business days."
     },
     "noAgent": {
-      "title": "No agent needed",
-      "desc": "No agent fees, no open houses, no hassle."
+      "title": "No agent fees",
+      "desc": "Sell directly to our acquisitions team with zero brokerage commissions or hidden costs."
     },
     "guaranteed": {
       "title": "Guaranteed offer",
-      "desc": "You always receive a fair and transparent offer from us."
+      "desc": "We acquire with committed capital and no financing contingencies, ensuring closing certainty."
     },
     "tenants": {
       "title": "Tenants can stay",
-      "desc": "We buy rented properties — your tenants do not have to leave."
+      "desc": "Existing lease agreements are honored in full, keeping your tenants settled without disruption."
     }
   },
   "howItWorks": {
     "title": "How it works",
-    "subtitle": "In three simple steps you sell your property to Huurbaken.",
+    "subtitle": "Three transparent steps from initial property details to notary transfer.",
     "step1": {
       "title": "Share your property details",
-      "desc": "Fill in the form with your contact details and property information."
+      "desc": "Complete the short form below with your property address, type, and contact information. No lengthy documentation required upfront."
     },
     "step2": {
       "title": "Receive an offer in 48 hours",
-      "desc": "We review your request and contact you with a fair offer."
+      "desc": "Our Dutch real estate specialists assess the rental yield and market value, then present a clear, non-binding written offer within 48 hours."
     },
     "step3": {
-      "title": "Direct transfer of the money",
-      "desc": "After agreement we handle everything. You receive the money directly."
+      "title": "Direct transfer at the notary",
+      "desc": "Once you accept, we coordinate the purchase agreement and complete the legal transfer at a Dutch notary on your preferred date."
     }
   },
   "form": {
     "title": "Request your free property offer",
-    "subtitle": "Tell us about your property. We will contact you within 48 hours.",
+    "subtitle": "Tell us about your rented property. Our acquisitions team will contact you within 48 hours.",
     "firstName": "First name",
     "lastName": "Last name",
     "email": "Email address",
@@ -56,17 +63,33 @@
     "propertyAddress": "Property address",
     "propertyType": "Property type",
     "propertyTypes": {
-      "APARTMENT": "Apartment",
-      "HOUSE": "House",
-      "BUILDING": "Building",
-      "COMMERCIAL": "Commercial property",
+      "APARTMENT": "Rented apartment",
+      "HOUSE": "Rented single-family home",
+      "BUILDING": "Multi-unit residential building",
+      "COMMERCIAL": "Mixed-use property",
       "OTHER": "Other"
     },
-    "message": "Additional information (optional)",
-    "messagePlaceholder": "Tell us more about your property, tenants, or other relevant details.",
-    "submit": "Send request",
+    "placeholders": {
+      "firstName": "Hendrik",
+      "lastName": "van Dijk",
+      "email": "hendrik@example.com",
+      "phone": "+31 6 1234 5678",
+      "propertyAddress": "Keizersgracht 412, Amsterdam"
+    },
+    "message": "Additional details (optional)",
+    "messagePlaceholder": "Number of units, current monthly rental income, or preferred timeline...",
+    "submit": "Request free offer",
     "submitting": "Sending...",
-    "error": "Something went wrong. Please try again."
+    "error": "Something went wrong. Please try again.",
+    "validation": {
+      "firstName": "Enter a first name with at least 2 characters.",
+      "lastName": "Enter a last name with at least 2 characters.",
+      "email": "Enter a valid email address.",
+      "phone": "Enter a phone number between 10 and 20 characters.",
+      "propertyAddress": "Enter a property address with at least 5 characters.",
+      "propertyType": "Select a property type.",
+      "message": "Keep additional details to 500 characters or fewer."
+    }
   },
   "thankYou": {
     "headline": "Thank you for your request",
@@ -74,7 +97,8 @@
     "backHome": "Back to home"
   },
   "footer": {
-    "tagline": "Huurbaken buys rented homes and buildings directly from owners.",
+    "logoAlt": "Huurbaken",
+    "tagline": "Direct acquisitions of rented homes and residential buildings across the Netherlands.",
     "rights": "All rights reserved."
   }
 }

@@ -11,30 +11,25 @@ export function Footer() {
   const t = useTranslations('footer')
 
   return (
-    <footer id="contact" className="bg-[#1B2F4E] text-white py-12 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-7xl mx-auto">
-        <div className="flex flex-col md:flex-row items-center justify-between gap-6">
-          {/* Left: Logo + Tagline */}
-          <div className="flex flex-col items-center md:items-start text-center md:text-left">
-            <Link href={`/${locale}`} className="mb-4">
-              <Image
-                src="/logo.svg"
-                alt="Huurbaken"
-                className="h-10 w-auto"
-              />
-            </Link>
-            <p className="text-[#B8960C] text-sm font-medium">
-              {t('tagline')}
-            </p>
-          </div>
-
-          {/* Right: Copyright */}
-          <div className="text-center md:text-right">
-            <p className="text-[#9CA3AF] text-sm">
-              &copy; {new Date().getFullYear()} Huurbaken. {t('rights')}
-            </p>
-          </div>
+    <footer className="bg-[#1B2F4E] text-white py-8">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div className="flex flex-col gap-2">
+          <Link href={`/${locale}`} className="mb-4">
+            <Image
+              src="/logo.svg"
+              alt={t('logoAlt')}
+              className="h-8 w-auto object-contain self-start"
+              width={200}
+              height={53}
+            />
+          </Link>
+          <p className="font-medium text-sm text-[#B8960C] max-w-md">
+            {t('tagline')}
+          </p>
         </div>
+        <p className="text-sm text-white/70">
+          &copy; {new Date().getFullYear()} Huurbaken B.V. {t('rights')}
+        </p>
       </div>
     </footer>
   )

@@ -2,53 +2,60 @@
   "nav": {
     "howItWorks": "Hoe het werkt",
     "contact": "Contact",
-    "getOffer": "Gratis bod aanvragen"
+    "getOffer": "Vraag vrijblijvend bod",
+    "logoAlt": "Huurbaken",
+    "primaryNavigation": "Hoofdnavigatie",
+    "languageSelector": "Taalkeuze",
+    "openMenu": "Menu openen",
+    "closeMenu": "Menu sluiten"
   },
   "hero": {
-    "badge": "Snel & Zeker",
-    "headline": "Verkoop uw verhuurde woning direct met zekerheid",
-    "subheadline": "Huurbaken koopt verhuurde woningen en gebouwen direct van eigenaren in heel Nederland. Geen makelaar, geen open huizen, geen gedoe.",
-    "cta": "Gratis bod aanvragen",
-    "secondaryCta": "Hoe het werkt"
+    "badge": "Directe aankoop van verhuurd vastgoed",
+    "headline": "Verkoop uw verhuurde woning direct en met zekerheid",
+    "subheadline": "Huurbaken koopt verhuurde woningen en beleggingspanden rechtstreeks van eigenaren in heel Nederland. Ontvang binnen 48 uur een gegarandeerd bod—zonder makelaarskosten en met behoud van uw huurders.",
+    "cta": "Vraag vrijblijvend bod",
+    "secondaryCta": "Hoe het werkt",
+    "imageAlt": "Modern Nederlands woongebouw met bakstenen gevel"
   },
   "trust": {
-    "title": "Waarom Nederlandse eigenaren kiezen voor Huurbaken",
+    "title": "Waarom vastgoedeigenaren kiezen voor Huurbaken",
+    "subtitle": "Een transparant en professioneel aankoopproces gericht op snelheid, discretie en continuïteit voor huurders.",
     "fast": {
-      "title": "Binnen 48 uur reactie",
-      "desc": "Wij nemen binnen 48 uur contact met u op na uw aanvraag."
+      "title": "Reactie binnen 48 uur",
+      "desc": "Ontvang binnen twee werkdagen een concrete waardebepaling en een schriftelijk aankoopvoorstel."
     },
     "noAgent": {
-      "title": "Geen makelaar nodig",
-      "desc": "Geen makelaarskosten, geen open huizen, geen gedoe."
+      "title": "Geen makelaarskosten",
+      "desc": "Verkoop rechtstreeks aan ons acquisitieteam zonder courtage of verborgen transactiekosten."
     },
     "guaranteed": {
       "title": "Gegarandeerd bod",
-      "desc": "U ontvangt altijd een eerlijk en transparant bod van ons."
+      "desc": "Wij kopen met eigen vermogen en zonder financieringsvoorbehoud voor maximale zekerheid."
     },
     "tenants": {
-      "title": "Huurders mogen blijven",
-      "desc": "Wij kopen verhuurde panden — uw huurders hoeven niet te vertrekken."
+      "title": "Huurders kunnen blijven",
+      "desc": "Bestaande huurovereenkomsten worden volledig gerespecteerd, zodat uw huurders rustig blijven wonen."
     }
   },
   "howItWorks": {
     "title": "Hoe het werkt",
-    "subtitle": "In drie eenvoudige stappen verkoopt u uw pand aan Huurbaken.",
+    "subtitle": "In drie heldere stappen van uw aanvraag naar de overdracht bij de notaris.",
     "step1": {
       "title": "Deel uw pandgegevens",
-      "desc": "Vul het formulier in met uw contactgegevens en informatie over uw pand."
+      "desc": "Vul het formulier in met het adres, type vastgoed en uw contactgegevens. Uitgebreide documentatie is vooraf niet nodig."
     },
     "step2": {
       "title": "Ontvang een bod binnen 48 uur",
-      "desc": "Wij beoordelen uw aanvraag en nemen contact op met een eerlijk bod."
+      "desc": "Onze vastgoedspecialisten beoordelen de huurstroom en marktwaarde en doen binnen 48 uur een helder, vrijblijvend bod."
     },
     "step3": {
-      "title": "Directe overdracht van het geld",
-      "desc": "Na akkoord regelen wij alles. U ontvangt het geld direct op uw rekening."
+      "title": "Directe overdracht bij de notaris",
+      "desc": "Na akkoord stellen wij de koopovereenkomst op en vindt de overdracht plaats bij de notaris op de door u gekozen datum."
     }
   },
   "form": {
-    "title": "Vraag uw gratis bod aan",
-    "subtitle": "Vertel ons over uw pand. Wij nemen binnen 48 uur contact met u op.",
+    "title": "Vraag uw vrijblijvende bod aan",
+    "subtitle": "Vertel ons meer over uw verhuurde pand. Ons acquisitieteam neemt binnen 48 uur contact op.",
     "firstName": "Voornaam",
     "lastName": "Achternaam",
     "email": "E-mailadres",
@@ -56,17 +63,33 @@
     "propertyAddress": "Adres van het pand",
     "propertyType": "Type pand",
     "propertyTypes": {
-      "APARTMENT": "Appartement",
-      "HOUSE": "Woning",
-      "BUILDING": "Gebouw",
-      "COMMERCIAL": "Commercieel vastgoed",
+      "APARTMENT": "Verhuurd appartement",
+      "HOUSE": "Verhuurde eengezinswoning",
+      "BUILDING": "Meergezins woongebouw",
+      "COMMERCIAL": "Gemengd gebruikspand",
       "OTHER": "Anders"
     },
-    "message": "Aanvullende informatie (optioneel)",
-    "messagePlaceholder": "Vertel ons meer over uw pand, huurders, of andere relevante details.",
-    "submit": "Aanvraag versturen",
+    "placeholders": {
+      "firstName": "Hendrik",
+      "lastName": "van Dijk",
+      "email": "hendrik@example.nl",
+      "phone": "+31 6 1234 5678",
+      "propertyAddress": "Keizersgracht 412, Amsterdam"
+    },
+    "message": "Aanvullende details (optioneel)",
+    "messagePlaceholder": "Aantal eenheden, huidige maandelijkse huuropbrengst of gewenste tijdlijn...",
+    "submit": "Vraag gratis bod aan",
     "submitting": "Versturen...",
-    "error": "Er is iets misgegaan. Probeer het opnieuw."
+    "error": "Er is iets misgegaan. Probeer het opnieuw.",
+    "validation": {
+      "firstName": "Vul een voornaam van minimaal 2 tekens in.",
+      "lastName": "Vul een achternaam van minimaal 2 tekens in.",
+      "email": "Vul een geldig e-mailadres in.",
+      "phone": "Vul een telefoonnummer van 10 tot 20 tekens in.",
+      "propertyAddress": "Vul een pandadres van minimaal 5 tekens in.",
+      "propertyType": "Selecteer een type pand.",
+      "message": "Houd aanvullende informatie op maximaal 500 tekens."
+    }
   },
   "thankYou": {
     "headline": "Bedankt voor uw aanvraag",
@@ -74,7 +97,8 @@
     "backHome": "Terug naar home"
   },
   "footer": {
-    "tagline": "Huurbaken koopt verhuurde woningen en gebouwen direct van eigenaren.",
+    "logoAlt": "Huurbaken",
+    "tagline": "Directe aankoop van verhuurde woningen en woongebouwen in heel Nederland.",
     "rights": "Alle rechten voorbehouden."
   }
 }

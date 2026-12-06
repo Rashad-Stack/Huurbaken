@@ -1,8 +1,40 @@
-<svg width="200" height="50" viewBox="0 0 200 50" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <!-- House icon -->
-  <path d="M10 35 L10 20 L20 10 L30 20 L30 35 L10 35 Z" fill="#1B2F4E"/>
-  <path d="M14 25 L14 32 L26 32 L26 25 L14 25 Z" fill="#B8960C"/>
-  <path d="M18 25 L18 32 L22 32 L22 25 L18 25 Z" fill="#1B2F4E"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 180" width="1024" height="271" fill="none" role="img" aria-label="Huurbaken Full Logo">
+  <!-- Background -->
+  <rect width="680" height="180" fill="#FFFFFF"/>
+
+  <!-- Icon Mark (Left) -->
+  <g transform="translate(10, 0)">
+    <!-- Gold Chimney -->
+    <rect x="30" y="42" width="14" height="32" fill="#C9A84C"/>
+
+    <!-- Gold Key-Bit L-Frame & Teeth -->
+    <path d="M172 44 L186 52 L186 154 L112 154 L116 140 L172 140 Z" fill="#C9A84C"/>
+    <path d="M136 154 L143 165 L151 165 L151 154 Z" fill="#C9A84C"/>
+    <rect x="158" y="154" width="12" height="15" fill="#C9A84C"/>
+
+    <!-- Tall Building (Right/Back) -->
+    <path d="M108 40 L138 14 L166 36 L166 134 L132 134 L132 76 L108 56 Z" fill="#1E3A5F"/>
+    <!-- Tall Building White Architectural Cutout -->
+    <path d="M118 44 L138 28 L138 74 L118 58 Z" fill="#FFFFFF"/>
+
+    <!-- Main House Silhouette -->
+    <path d="M14 82 L72 34 L126 78 L126 134 L110 134 L106 119 A13 13 0 1 0 94 119 L89 154 L14 154 Z" fill="#1E3A5F"/>
+
+    <!-- House Left White Cutout -->
+    <path d="M29 89 L68 56 L68 139 L29 139 Z" fill="#FFFFFF"/>
+
+    <!-- House Window -->
+    <rect x="41" y="99" width="15" height="24" fill="#1E3A5F"/>
+  </g>
+
   <!-- Wordmark -->
-  <text x="40" y="32" font-family="Inter, sans-serif" font-weight="700" font-size="24" fill="#1B2F4E">Huurbaken</text>
+  <text
+    x="222"
+    y="114"
+    fill="#1E3A5F"
+    font-family="'Red Hat Text', 'Inter', 'Helvetica Neue', Arial, sans-serif"
+    font-size="76"
+    font-weight="700"
+    letter-spacing="-1.5"
+  >Huurbaken</text>
 </svg>
