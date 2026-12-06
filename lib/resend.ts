@@ -3,16 +3,15 @@ import { Resend } from 'resend'
 let resendInstance: Resend | null = null
 
 export function getResend() {
-  if (!resendInstance) {
-    resendInstance = new Resend(process.env.RESEND_API_KEY || 're_dummy')
-  }
-  return resendInstance
-}
+  const apiKey = process.env.RESEND_API_KEY
 
-export const resend = {
-  emails: {
-    send: async (options: any) => {
-      return getResend().emails.send(options)
-    }
+  if (!apiKey) {
+    throw new Error('RESEND_API_KEY is not configured')
   }
+
+  if (!resendInstance) {
+    resendInstance = new Resend(apiKey)
+  }
+
+  return resendInstance
 }
