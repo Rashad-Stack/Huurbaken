@@ -6,16 +6,25 @@ import { usePathname, useRouter } from 'next/navigation'
 import { useTranslations } from 'next-intl'
 import Image from 'next/image'
 import { Button } from '@/components/ui/button'
+import { useAppLocale } from '@/i18n/useAppLocale'
+import type { Locale } from '@/i18n/locales'
 
 export function Navbar() {
   const pathname = usePathname()
   const router = useRouter()
+  const currentLocale = useAppLocale()
   const t = useTranslations('nav')
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
 
-  const currentLocale = pathname.split('/')[1] === 'en' ? 'en' : 'nl'
+  const homeHref = `/${currentLocale}`
+  const howItWorksHref = `${homeHref}#how-it-works`
+  const contactHref = `${homeHref}#contact`
+  const navigationLinks = [
+    { href: howItWorksHref, label: t('howItWorks') },
+    { href: contactHref, label: t('contact') }
+  ]
 
-  const switchLocale = (locale: 'nl' | 'en') => {
+  const switchLocale = (locale: Locale) => {
     if (locale !== currentLocale) {
       const localizedPathname = pathname.replace(/^\/(nl|en)(?=\/|$)/, `/${locale}`)
       router.push(`${localizedPathname}${window.location.search}${window.location.hash}`)
@@ -27,7 +36,7 @@ export function Navbar() {
     <header className="sticky top-0 z-30 bg-white border-b border-[#E5E7EB]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
         {/* Logo */}
-        <Link href={`/${currentLocale}`} className="flex items-center shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1B2F4E] rounded">
+        <Link href={homeHref} className="flex items-center shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1B2F4E] rounded">
           <Image
             src="/logo.svg"
             alt={t('logoAlt')}
@@ -39,18 +48,15 @@ export function Navbar() {
 
         {/* Nav Links */}
         <nav aria-label={t('primaryNavigation')} className="hidden md:flex items-center gap-8">
-          <Link
-            href={`/${currentLocale}#how-it-works`}
-            className="font-medium text-sm text-[#6B7280] hover:text-[#1B2F4E] transition-colors duration-150"
-          >
-            {t('howItWorks')}
-          </Link>
-          <Link
-            href={`/${currentLocale}#contact`}
-            className="font-medium text-sm text-[#6B7280] hover:text-[#1B2F4E] transition-colors duration-150"
-          >
-            {t('contact')}
-          </Link>
+          {navigationLinks.map(({ href, label }) => (
+            <Link
+              key={href}
+              href={href}
+              className="font-medium text-sm text-[#6B7280] hover:text-[#1B2F4E] transition-colors duration-150"
+            >
+              {label}
+            </Link>
+          ))}
         </nav>
 
         {/* Right side: Language toggle + CTA */}
@@ -87,7 +93,7 @@ export function Navbar() {
 
           {/* CTA Button */}
           <Button asChild className="hidden sm:inline-flex items-center justify-center gap-2 px-6 py-3 rounded bg-[#1B2F4E] text-white font-medium text-sm shadow-sm transition-colors duration-150 hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1B2F4E] focus-visible:ring-offset-2">
-            <Link href={`/${currentLocale}#contact`}>
+            <Link href={contactHref}>
               {t('getOffer')}
             </Link>
           </Button>
@@ -117,22 +123,18 @@ export function Navbar() {
       {/* Mobile Dropdown Menu */}
       <div id="mobile-nav" className={`${isMobileMenuOpen ? 'block' : 'hidden'} md:hidden border-t border-[#E5E7EB] bg-white px-4 py-4`}>
         <div className="flex flex-col gap-4">
+          {navigationLinks.map(({ href, label }) => (
+            <Link
+              key={href}
+              href={href}
+              onClick={() => setIsMobileMenuOpen(false)}
+              className="font-medium text-sm text-[#1A1A1A] py-1"
+            >
+              {label}
+            </Link>
+          ))}
           <Link
-            href={`/${currentLocale}#how-it-works`}
-            onClick={() => setIsMobileMenuOpen(false)}
-            className="font-medium text-sm text-[#1A1A1A] py-1"
-          >
-            {t('howItWorks')}
-          </Link>
-          <Link
-            href={`/${currentLocale}#contact`}
-            onClick={() => setIsMobileMenuOpen(false)}
-            className="font-medium text-sm text-[#1A1A1A] py-1"
-          >
-            {t('contact')}
-          </Link>
-          <Link
-            href={`/${currentLocale}#contact`}
+            href={contactHref}
             onClick={() => setIsMobileMenuOpen(false)}
             className="inline-flex items-center justify-center px-6 py-3 rounded bg-[#1B2F4E] text-white font-medium text-sm"
           >

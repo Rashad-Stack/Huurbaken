@@ -1,5 +1,3 @@
-'use client'
-
 import { useTranslations } from 'next-intl'
 import { Card } from '@/components/ui/card'
 import { Banknote, Building2, Clock3, ShieldCheck } from 'lucide-react'

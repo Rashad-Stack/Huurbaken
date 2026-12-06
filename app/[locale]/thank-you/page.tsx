@@ -1,16 +1,13 @@
-'use client'
-
 import Link from 'next/link'
 import { useTranslations } from 'next-intl'
-import { usePathname } from 'next/navigation'
 import { Button } from '@/components/ui/button'
 import { ArrowLeft, Check } from 'lucide-react'
 import { Footer } from '@/components/Footer'
 import { Navbar } from '@/components/Navbar'
+import { useAppLocale } from '@/i18n/useAppLocale'
 
 export default function ThankYouPage() {
-  const pathname = usePathname()
-  const locale = pathname.split('/')[1] || 'nl'
+  const locale = useAppLocale()
   const t = useTranslations('thankYou')
 
   return (

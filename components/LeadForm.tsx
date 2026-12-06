@@ -4,10 +4,11 @@ import { useState } from 'react'
 import { zodResolver } from '@hookform/resolvers/zod'
 import { ArrowRight, Mail, MapPin, Phone } from 'lucide-react'
 import { useTranslations } from 'next-intl'
-import { usePathname, useRouter } from 'next/navigation'
+import { useRouter } from 'next/navigation'
 import { Controller, useForm } from 'react-hook-form'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent } from '@/components/ui/card'
+import { FormFieldError } from '@/components/FormFieldError'
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
 import {
@@ -18,6 +19,7 @@ import {
   SelectValue
 } from '@/components/ui/select'
 import { Textarea } from '@/components/ui/textarea'
+import { useAppLocale } from '@/i18n/useAppLocale'
 import { leadSchema, type LeadInput } from '@/lib/validations'
 
 const inputClassName =
@@ -28,10 +30,9 @@ const iconInputClassName = `${inputClassName} pl-10`
 const labelClassName = 'text-xs font-semibold leading-4 text-[#1A1C1E]'
 
 export function LeadForm() {
-  const pathname = usePathname()
+  const locale = useAppLocale()
   const router = useRouter()
   const t = useTranslations('form')
-  const locale = pathname.split('/')[1] === 'en' ? 'en' : 'nl'
   const [isSubmitting, setIsSubmitting] = useState(false)
   const [error, setError] = useState<string | null>(null)
 
@@ -103,9 +104,9 @@ export function LeadForm() {
                     aria-invalid={Boolean(errors.firstName)}
                     className={inputClassName}
                   />
-                  {errors.firstName && (
-                    <p className="text-sm text-red-600">{t('validation.firstName')}</p>
-                  )}
+                  <FormFieldError
+                    message={errors.firstName ? t('validation.firstName') : undefined}
+                  />
                 </div>
                 <div className="flex flex-col gap-1">
                   <Label htmlFor="lastName" className={labelClassName}>{t('lastName')}</Label>
@@ -117,9 +118,9 @@ export function LeadForm() {
                     aria-invalid={Boolean(errors.lastName)}
                     className={inputClassName}
                   />
-                  {errors.lastName && (
-                    <p className="text-sm text-red-600">{t('validation.lastName')}</p>
-                  )}
+                  <FormFieldError
+                    message={errors.lastName ? t('validation.lastName') : undefined}
+                  />
                 </div>
               </div>
 
@@ -138,9 +139,9 @@ export function LeadForm() {
                       className={iconInputClassName}
                     />
                   </div>
-                  {errors.email && (
-                    <p className="text-sm text-red-600">{t('validation.email')}</p>
-                  )}
+                  <FormFieldError
+                    message={errors.email ? t('validation.email') : undefined}
+                  />
                 </div>
                 <div className="flex flex-col gap-1">
                   <Label htmlFor="phone" className={labelClassName}>{t('phone')}</Label>
@@ -156,9 +157,9 @@ export function LeadForm() {
                       className={iconInputClassName}
                     />
                   </div>
-                  {errors.phone && (
-                    <p className="text-sm text-red-600">{t('validation.phone')}</p>
-                  )}
+                  <FormFieldError
+                    message={errors.phone ? t('validation.phone') : undefined}
+                  />
                 </div>
               </div>
 
@@ -176,9 +177,9 @@ export function LeadForm() {
                       className={iconInputClassName}
                     />
                   </div>
-                  {errors.propertyAddress && (
-                    <p className="text-sm text-red-600">{t('validation.propertyAddress')}</p>
-                  )}
+                  <FormFieldError
+                    message={errors.propertyAddress ? t('validation.propertyAddress') : undefined}
+                  />
                 </div>
                 <div className="flex flex-col gap-1">
                   <Label htmlFor="propertyType" className={labelClassName}>{t('propertyType')}</Label>
@@ -211,9 +212,9 @@ export function LeadForm() {
                       </Select>
                     )}
                   />
-                  {errors.propertyType && (
-                    <p className="text-sm text-red-600">{t('validation.propertyType')}</p>
-                  )}
+                  <FormFieldError
+                    message={errors.propertyType ? t('validation.propertyType') : undefined}
+                  />
                 </div>
               </div>
 
@@ -227,9 +228,9 @@ export function LeadForm() {
                   aria-invalid={Boolean(errors.message)}
                   className="w-full rounded-lg border-[#C4C6CF] bg-white px-4 py-2.5 text-base leading-6 text-[#1A1C1E] placeholder:text-[#43474E] focus-visible:border-[#1E3A5F] focus-visible:ring-[#D5E3FF] focus-visible:ring-offset-0"
                 />
-                {errors.message && (
-                  <p className="text-sm text-red-600">{t('validation.message')}</p>
-                )}
+                <FormFieldError
+                  message={errors.message ? t('validation.message') : undefined}
+                />
               </div>
 
               <Button

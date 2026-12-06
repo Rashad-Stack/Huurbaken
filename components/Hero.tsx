@@ -1,15 +1,13 @@
-'use client'
-
 import Link from 'next/link'
 import { useTranslations } from 'next-intl'
-import { usePathname } from 'next/navigation'
 import { Button } from '@/components/ui/button'
 import Image from 'next/image'
+import { useAppLocale } from '@/i18n/useAppLocale'
 
 export function Hero() {
-  const pathname = usePathname()
-  const locale = pathname.split('/')[1] || 'nl'
+  const locale = useAppLocale()
   const t = useTranslations('hero')
+  const homeHref = `/${locale}`
 
   return (
     <section className="py-16 md:py-20 bg-white">
@@ -36,13 +34,13 @@ export function Hero() {
           {/* Buttons */}
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
             <Button asChild className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded bg-[#1B2F4E] text-white font-medium text-sm shadow-sm transition-colors duration-150 hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1B2F4E] focus-visible:ring-offset-2">
-              <Link href={`/${locale}#contact`}>
+              <Link href={`${homeHref}#contact`}>
                 {t('cta')}
               </Link>
             </Button>
 
             <Button asChild variant="outline" className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded bg-white text-[#1B2F4E] border border-[#E5E7EB] font-medium text-sm transition-colors duration-150 hover:bg-[#F8F8F8] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1B2F4E] focus-visible:ring-offset-2">
-              <Link href={`/${locale}#how-it-works`}>
+              <Link href={`${homeHref}#how-it-works`}>
                 {t('secondaryCta')}
               </Link>
             </Button>
