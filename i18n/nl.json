@@ -62,6 +62,7 @@
     "phone": "Telefoonnummer",
     "propertyAddress": "Adres van het pand",
     "propertyType": "Type pand",
+    "selectPropertyType": "Selecteer type pand",
     "propertyTypes": {
       "APARTMENT": "Verhuurd appartement",
       "HOUSE": "Verhuurde eengezinswoning",
@@ -72,7 +73,7 @@
     "placeholders": {
       "firstName": "Hendrik",
       "lastName": "van Dijk",
-      "email": "hendrik@example.nl",
+      "email": "hendrik@vandijk-beheer.nl",
       "phone": "+31 6 1234 5678",
       "propertyAddress": "Keizersgracht 412, Amsterdam"
     },

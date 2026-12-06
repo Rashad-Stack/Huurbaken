@@ -62,6 +62,7 @@
     "phone": "Phone number",
     "propertyAddress": "Property address",
     "propertyType": "Property type",
+    "selectPropertyType": "Select property type",
     "propertyTypes": {
       "APARTMENT": "Rented apartment",
       "HOUSE": "Rented single-family home",
@@ -72,7 +73,7 @@
     "placeholders": {
       "firstName": "Hendrik",
       "lastName": "van Dijk",
-      "email": "hendrik@example.com",
+      "email": "hendrik@vandijk-beheer.nl",
       "phone": "+31 6 1234 5678",
       "propertyAddress": "Keizersgracht 412, Amsterdam"
     },

@@ -2,78 +2,65 @@
 
 import { useTranslations } from 'next-intl'
 import { Card } from '@/components/ui/card'
+import { Banknote, Building2, Clock3, ShieldCheck } from 'lucide-react'
 
 export function TrustBadges() {
   const t = useTranslations('trust')
 
   const badges = [
     {
-      icon: (
-        <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
-        </svg>
-      ),
-      iconBg: 'bg-[#1B2F4E]/10 text-[#1B2F4E]',
+      icon: <Clock3 className="h-6 w-6" aria-hidden="true" />,
+      iconBg: 'bg-[#D5E3FF] text-[#1E3A5F]',
       title: t('fast.title'),
       desc: t('fast.desc')
     },
     {
-      icon: (
-        <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-        </svg>
-      ),
-      iconBg: 'bg-[#B8960C]/10 text-[#B8960C]',
+      icon: <Banknote className="h-6 w-6" aria-hidden="true" />,
+      iconBg: 'bg-[#FFEFCE] text-[#3D2E00]',
       title: t('noAgent.title'),
       desc: t('noAgent.desc')
     },
     {
-      icon: (
-        <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-        </svg>
-      ),
-      iconBg: 'bg-[#1B2F4E]/10 text-[#1B2F4E]',
+      icon: <ShieldCheck className="h-6 w-6" aria-hidden="true" />,
+      iconBg: 'bg-[#D5E3FF] text-[#1E3A5F]',
       title: t('guaranteed.title'),
       desc: t('guaranteed.desc')
     },
     {
-      icon: (
-        <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z" />
-          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 22V12h6v10" />
-        </svg>
-      ),
-      iconBg: 'bg-[#B8960C]/10 text-[#B8960C]',
+      icon: <Building2 className="h-6 w-6" aria-hidden="true" />,
+      iconBg: 'bg-[#FFEFCE] text-[#3D2E00]',
       title: t('tenants.title'),
       desc: t('tenants.desc')
     }
   ]
 
   return (
-    <section className="py-16 bg-[#F8F8F8] border-y border-[#E5E7EB]">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col gap-10">
+    <section className="border-y border-[#C4C6CF] bg-[#F4F3F7] py-12">
+      <div className="mx-auto flex max-w-7xl flex-col gap-8 px-4 md:px-8">
         <div className="max-w-2xl flex flex-col gap-2">
-          <h2 className="font-bold text-3xl sm:text-4xl text-[#1A1A1A] text-balance">
+          <h2 className="text-balance text-[28px] font-bold leading-[34px] text-[#1A1C1E] md:text-[36px] md:leading-[44px]">
             {t('title')}
           </h2>
-          <p className="text-base text-[#6B7280] text-pretty">
+          <p className="text-pretty text-base leading-6 text-[#43474E]">
             {t('subtitle')}
           </p>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+        <div className="grid grid-cols-1 items-stretch gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {badges.map((badge, index) => (
-            <Card key={index} className="h-full flex flex-col gap-4 p-6 rounded-lg bg-white border border-[#E5E7EB] shadow-sm">
-              <div className={`w-11 h-11 rounded ${badge.iconBg} flex items-center justify-center`}>
+            <Card
+              key={index}
+              className="flex h-full flex-col gap-4 rounded-xl border border-[#C4C6CF] bg-white p-6 shadow-sm"
+            >
+              <div className={`flex h-11 w-11 items-center justify-center rounded ${badge.iconBg}`}>
                 {badge.icon}
               </div>
               <header className="flex flex-col gap-1">
-                <h3 className="font-semibold text-lg text-[#1A1A1A]">
+                <h3 className="text-xl font-semibold leading-7 text-[#1A1C1E]">
                   {badge.title}
                 </h3>
               </header>
-              <p className="text-sm text-[#6B7280]">
+              <p className="text-sm leading-5 text-[#43474E]">
                 {badge.desc}
               </p>
             </Card>
